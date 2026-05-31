@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corrientes Trip — Brand Strategy</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0e0c08;
+    --cream: #f5f0e8;
+    --gold: #c8922a;
+    --gold-light: #e8b84b;
+    --rust: #9e4a1e;
+    --water: #2a5e6e;
+    --water-light: #4a8a9e;
+    --sand: #d4c4a0;
+    --night: #1a1408;
+    --muted: #6b5f4a;
+    --border: rgba(200,146,42,0.2);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: var(--ink);
+    padding: 0 40px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+    border-bottom: 0.5px solid rgba(200,146,42,0.3);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px; font-weight: 500;
+    color: var(--gold-light);
+    letter-spacing: 0.5px;
+  }
+
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: rgba(245,240,232,0.5);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* HERO */
+  .hero {
+    height: 100vh; min-height: 700px;
+    background: var(--ink);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    padding-top: 56px;
+  }
+
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 60% 40% at 50% 70%, rgba(158,74,30,0.25) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 30% at 50% 68%, rgba(200,146,42,0.15) 0%, transparent 60%);
+  }
+
+  .hero-line {
+    position: absolute; bottom: 38%; left: 0; right: 0;
+    height: 0.5px; background: linear-gradient(90deg, transparent, rgba(200,146,42,0.3), transparent);
+  }
+
+  .hero-eyebrow {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 5px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+    position: relative;
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(56px, 8vw, 100px);
+    font-weight: 300;
+    line-height: 0.95;
+    color: var(--cream);
+    text-align: center;
+    position: relative;
+    letter-spacing: -1px;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px; font-weight: 300;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: rgba(245,240,232,0.4);
+    margin-top: 28px;
+    position: relative;
+  }
+
+  .hero-scroll {
+    position: absolute; bottom: 32px;
+    font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+    color: rgba(245,240,232,0.3);
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+  }
+
+  .scroll-line {
+    width: 0.5px; height: 40px;
+    background: linear-gradient(to bottom, rgba(200,146,42,0.5), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; } 50% { opacity: 1; }
+  }
+
+  /* SECTIONS */
+  section {
+    padding: 100px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .full-bleed {
+    max-width: none;
+    padding-left: 0; padding-right: 0;
+  }
+
+  .section-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px; font-weight: 300;
+    color: rgba(200,146,42,0.12);
+    line-height: 1;
+    margin-bottom: -16px;
+  }
+
+  .section-label {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 4px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 400; line-height: 1.1;
+    color: var(--ink);
+    margin-bottom: 24px;
+  }
+
+  .section-title em { font-style: italic; color: var(--rust); }
+
+  .section-intro {
+    font-size: 17px; font-weight: 300;
+    color: var(--muted); line-height: 1.8;
+    max-width: 640px;
+    margin-bottom: 48px;
+  }
+
+  hr.ornament {
+    border: none;
+    border-top: 0.5px solid var(--border);
+    width: 80px; margin: 32px 0;
+  }
+
+  /* DARK SECTIONS */
+  .dark-section {
+    background: var(--night);
+    color: var(--cream);
+    padding: 100px 40px;
+  }
+
+  .dark-section .section-title { color: var(--cream); }
+  .dark-section .section-intro { color: rgba(245,240,232,0.55); }
+  .dark-section .section-label { color: var(--gold-light); }
+
+  /* POSITIONING */
+  .positioning-box {
+    background: var(--ink);
+    border-radius: 12px;
+    padding: 56px 64px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .positioning-box::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  .positioning-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 300; font-style: italic;
+    color: var(--cream);
+    line-height: 1.5;
+    margin-bottom: 32px;
+  }
+
+  .positioning-detail {
+    font-size: 14px; color: rgba(245,240,232,0.5);
+    line-height: 1.9;
+    columns: 2; column-gap: 40px;
+  }
+
+  /* MISSION / VALUES */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .card {
+    background: white;
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+  }
+
+  .card-icon {
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 12px;
+  }
+
+  .card-body {
+    font-size: 14px; color: var(--muted);
+    line-height: 1.8;
+  }
+
+  /* VALUES GRID */
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .value-card {
+    border: 0.5px solid var(--border);
+    border-radius: 10px;
+    padding: 28px 24px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+
+  .value-card::before {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+
+  .value-card:hover { border-color: var(--gold); }
+  .value-card:hover::before { transform: scaleX(1); }
+
+  .value-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; font-weight: 300;
+    color: rgba(200,146,42,0.2);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .value-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .value-desc {
+    font-size: 13px; color: var(--muted); line-height: 1.7;
+  }
+
+  /* PERSONAS */
+  .persona-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .persona-card {
+    background: var(--ink);
+    border-radius: 12px;
+    padding: 32px 28px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .persona-card::after {
+    content: '';
+    position: absolute; top: 0; right: 0;
+    width: 80px; height: 80px;
+    border-radius: 0 12px 0 80px;
+    background: rgba(200,146,42,0.08);
+  }
+
+  .persona-role {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .persona-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px; font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 4px;
+  }
+
+  .persona-age {
+    font-size: 12px; color: rgba(245,240,232,0.4);
+    margin-bottom: 20px;
+  }
+
+  .persona-trait {
+    display: flex; align-items: flex-start; gap: 8px;
+    font-size: 12px; color: rgba(245,240,232,0.65);
+    line-height: 1.5; margin-bottom: 6px;
+  }
+
+  .persona-trait::before {
+    content: '—';
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+
+  .persona-quote {
+    margin-top: 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px; font-style: italic;
+    color: rgba(245,240,232,0.5);
+    line-height: 1.6;
+    border-top: 0.5px solid rgba(200,146,42,0.2);
+    padding-top: 16px;
+  }
+
+  /* BRAND STORY */
+  .story-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 64px;
+    align-items: start;
+  }
+
+  .story-sidebar {
+    position: sticky; top: 80px;
+  }
+
+  .story-chapter {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .story-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px; font-weight: 300;
+    line-height: 1.1;
+    color: var(--cream);
+  }
+
+  .story-body {
+    font-size: 15px; font-weight: 300;
+    color: rgba(245,240,232,0.65);
+    line-height: 2;
+  }
+
+  .story-body p { margin-bottom: 1.5em; }
+  .story-body p:last-child { margin-bottom: 0; }
+
+  .story-pullquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-style: italic; font-weight: 300;
+    color: var(--gold-light);
+    line-height: 1.5;
+    border-left: 1px solid var(--gold);
+    padding-left: 24px;
+    margin: 32px 0;
+  }
+
+  /* TONE OF VOICE */
+  .tone-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .tone-card {
+    border-radius: 10px;
+    padding: 28px;
+    background: rgba(245,240,232,0.05);
+    border: 0.5px solid rgba(200,146,42,0.15);
+  }
+
+  .tone-type {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .tone-type.is { color: var(--gold-light); }
+  .tone-type.not { color: rgba(245,240,232,0.3); }
+
+  .tone-item {
+    font-size: 13px;
+    color: rgba(245,240,232,0.65);
+    padding: 6px 0;
+    border-bottom: 0.5px solid rgba(245,240,232,0.05);
+    line-height: 1.5;
+  }
+
+  .tone-item:last-child { border-bottom: none; }
+
+  .tone-example {
+    margin-top: 20px;
+    background: rgba(200,146,42,0.08);
+    border-radius: 8px;
+    padding: 16px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px; font-style: italic;
+    color: rgba(245,240,232,0.8);
+    line-height: 1.6;
+  }
+
+  /* TAGLINES */
+  .tagline-list {
+    display: flex; flex-direction: column; gap: 0;
+  }
+
+  .tagline-row {
+    display: grid;
+    grid-template-columns: 120px 1fr 200px;
+    gap: 32px;
+    align-items: center;
+    padding: 24px 0;
+    border-bottom: 0.5px solid var(--border);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .tagline-row:first-child { border-top: 0.5px solid var(--border); }
+  .tagline-row:hover { padding-left: 8px; }
+
+  .tagline-use {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .tagline-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 400; font-style: italic;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+
+  .tagline-note {
+    font-size: 12px; color: var(--muted);
+    text-align: right;
+  }
+
+  /* VISUAL IDENTITY */
+  .palette-row {
+    display: flex; gap: 12px; margin-bottom: 32px;
+  }
+
+  .swatch-wrap { flex: 1; }
+  .swatch {
+    height: 80px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+
+  .swatch-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+
+  .swatch-hex {
+    font-size: 11px; color: var(--sand);
+    font-family: monospace;
+  }
+
+  .type-specimen {
+    background: var(--ink);
+    border-radius: 12px;
+    padding: 48px;
+    margin-bottom: 16px;
+  }
+
+  .type-display {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px; font-weight: 300; font-style: italic;
+    color: var(--cream);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .type-label {
+    font-size: 11px; color: rgba(245,240,232,0.3);
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  .type-body-sample {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px; font-weight: 300;
+    color: rgba(245,240,232,0.6);
+    line-height: 1.8;
+    margin-top: 20px;
+  }
+
+  /* PILLARS */
+  .pillars-layout {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0;
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .pillar-col {
+    padding: 32px 20px;
+    border-right: 0.5px solid var(--border);
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+
+  .pillar-col:last-child { border-right: none; }
+
+  .pillar-col:hover { background: rgba(200,146,42,0.05); }
+
+  .pillar-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px; font-weight: 300;
+    color: rgba(200,146,42,0.15);
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+
+  .pillar-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--ink);
+    margin-bottom: 10px;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    height: 120px;
+  }
+
+  .pillar-desc {
+    font-size: 11px; color: var(--muted);
+    line-height: 1.7;
+    margin-top: 12px;
+  }
+
+  /* CUSTOMER JOURNEY */
+  .journey-steps {
+    display: flex; gap: 0;
+    position: relative;
+  }
+
+  .journey-steps::before {
+    content: '';
+    position: absolute;
+    top: 28px; left: 28px; right: 28px; height: 0.5px;
+    background: var(--border);
+    z-index: 0;
+  }
+
+  .journey-step {
+    flex: 1;
+    position: relative; z-index: 1;
+    text-align: center;
+    padding: 0 12px;
+  }
+
+  .step-dot {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: white;
+    border: 0.5px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 16px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 500;
+    color: var(--gold);
+    transition: all 0.2s;
+    cursor: default;
+  }
+
+  .journey-step:hover .step-dot {
+    background: var(--ink);
+    border-color: var(--gold);
+    color: var(--gold-light);
+  }
+
+  .step-label {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px; font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  .step-desc {
+    font-size: 11px; color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* INSTAGRAM STRATEGY */
+  .ig-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .ig-card {
+    background: var(--night);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .ig-card-header {
+    padding: 20px 20px 16px;
+    border-bottom: 0.5px solid rgba(200,146,42,0.15);
+  }
+
+  .ig-card-type {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .ig-card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 400;
+    color: var(--cream);
+  }
+
+  .ig-card-body {
+    padding: 16px 20px 20px;
+  }
+
+  .ig-item {
+    font-size: 12px; color: rgba(245,240,232,0.55);
+    padding: 5px 0;
+    border-bottom: 0.5px solid rgba(245,240,232,0.05);
+    line-height: 1.4;
+  }
+
+  .ig-item:last-child { border-bottom: none; }
+
+  /* WEBSITE STRATEGY */
+  .sitemap {
+    display: flex; flex-direction: column; gap: 8px;
+  }
+
+  .sitemap-row {
+    display: flex; gap: 8px;
+  }
+
+  .sitemap-node {
+    background: white;
+    border: 0.5px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    flex: 1;
+  }
+
+  .sitemap-node.primary {
+    background: var(--ink);
+    border-color: var(--gold);
+  }
+
+  .node-label {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+
+  .node-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px; font-weight: 500;
+    color: var(--ink);
+  }
+
+  .sitemap-node.primary .node-title { color: var(--cream); }
+
+  .node-desc {
+    font-size: 11px; color: var(--muted);
+    margin-top: 4px;
+    line-height: 1.5;
+  }
+
+  .sitemap-node.primary .node-desc { color: rgba(245,240,232,0.45); }
+
+  /* COMPETITIVE DIFF */
+  .diff-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .diff-table th {
+    font-family: 'Syne', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold-light);
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 0.5px solid rgba(200,146,42,0.3);
+  }
+
+  .diff-table td {
+    font-size: 13px;
+    color: rgba(245,240,232,0.65);
+    padding: 12px 16px;
+    border-bottom: 0.5px solid rgba(245,240,232,0.05);
+    vertical-align: top;
+    line-height: 1.5;
+  }
+
+  .diff-table tr:last-child td { border-bottom: none; }
+
+  .diff-table .highlight td {
+    color: var(--cream); background: rgba(200,146,42,0.07);
+    font-weight: 500;
+  }
+
+  .check { color: var(--gold-light); }
+  .cross { color: rgba(245,240,232,0.2); }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink);
+    padding: 64px 40px;
+    text-align: center;
+    border-top: 0.5px solid rgba(200,146,42,0.2);
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; font-weight: 300;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  .footer-logo em { font-style: italic; color: var(--gold-light); }
+
+  .footer-tagline {
+    font-size: 12px; letter-spacing: 4px; text-transform: uppercase;
+    color: rgba(245,240,232,0.25);
+    margin-bottom: 40px;
+  }
+
+  .footer-note {
+    font-size: 11px; color: rgba(245,240,232,0.2);
+    letter-spacing: 1px;
+  }
+
+  /* UTILITIES */
+  .text-gold { color: var(--gold); }
+  .mt-8 { margin-top: 8px; }
+  .mt-16 { margin-top: 16px; }
+  .mt-24 { margin-top: 24px; }
+  .mt-40 { margin-top: 40px; }
+  .mb-8 { margin-bottom: 8px; }
+
+  .big-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(28px, 3.5vw, 44px);
+    font-weight: 300; font-style: italic;
+    color: var(--cream);
+    line-height: 1.4;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .big-quote strong {
+    font-weight: 400;
+    color: var(--gold-light);
+  }
+
+  @media (max-width: 768px) {
+    nav { padding: 0 20px; }
+    .nav-links { display: none; }
+    section { padding: 60px 20px; }
+    .two-col, .tone-grid, .persona-grid, .ig-grid { grid-template-columns: 1fr; }
+    .values-grid { grid-template-columns: 1fr 1fr; }
+    .pillars-layout { grid-template-columns: repeat(2, 1fr); }
+    .pillar-name { writing-mode: unset; transform: none; height: auto; }
+    .story-layout { grid-template-columns: 1fr; }
+    .story-sidebar { position: static; }
+    .tagline-row { grid-template-columns: 1fr; gap: 8px; }
+    .tagline-note { text-align: left; }
+    .journey-steps { flex-direction: column; }
+    .journey-steps::before { display: none; }
+    .sitemap-row { flex-direction: column; }
+    .positioning-detail { columns: 1; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-logo">Corrientes <em style="font-style:italic">Trip</em></span>
+  <ul class="nav-links">
+    <li><a href="#positioning">Positioning</a></li>
+    <li><a href="#identity">Identity</a></li>
+    <li><a href="#audience">Audience</a></li>
+    <li><a href="#story">Story</a></li>
+    <li><a href="#visual">Visual</a></li>
+    <li><a href="#strategy">Strategy</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-line"></div>
+  <p class="hero-eyebrow">Brand Strategy Document — 2025</p>
+  <h1 class="hero-title">Corrientes<br><em>Trip</em></h1>
+  <p class="hero-sub">Brand Architecture · Identity · Strategy</p>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</div>
+
+<!-- SECTION 01: POSITIONING -->
+<section id="positioning">
+  <p class="section-number">01</p>
+  <p class="section-label">Brand Positioning</p>
+  <h2 class="section-title">Where you <em>stand</em> in the world</h2>
+  <p class="section-intro">Corrientes Trip occupies a category that doesn't fully exist yet in Argentina: the lifestyle travel experience that isn't tourism, isn't a hostel, and isn't a festival — but contains the best of all three.</p>
+  <hr class="ornament">
+
+  <div class="positioning-box">
+    <p class="positioning-quote">"Corrientes Trip is the escape Buenos Aires didn't know it needed — a premium sensory retreat in wild Argentina, where sunset DJ sets meet ancient rivers, and a bonfire becomes the best conversation you've had in years."</p>
+    <div class="positioning-detail">
+      <p><strong style="color:rgba(245,240,232,0.8)">Category:</strong> Lifestyle travel experience / boutique retreat</p>
+      <p><strong style="color:rgba(245,240,232,0.8)">Position:</strong> Premium emotional escape for urban creatives who want nature without sacrificing culture</p>
+      <p><strong style="color:rgba(245,240,232,0.8)">Space owned:</strong> The intersection of wellness, adventure, music, and Argentine soul</p>
+      <p><strong style="color:rgba(245,240,232,0.8)">Against:</strong> Packaged tourism, mass travel, urban noise, digital overload</p>
+      <p><strong style="color:rgba(245,240,232,0.8)">Emotional territory:</strong> Nostalgia for slowness, hunger for connection, permission to feel</p>
+      <p><strong style="color:rgba(245,240,232,0.8)">Price perception:</strong> Worth every peso — not because it's expensive, but because nothing else gives you this</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 02: MISSION & PERSONALITY -->
+<section id="identity" style="padding-top: 0;">
+  <p class="section-number">02</p>
+  <p class="section-label">Mission & Personality</p>
+  <h2 class="section-title">Who we <em>are</em></h2>
+
+  <div class="two-col">
+    <div class="card">
+      <p class="card-icon">Mission</p>
+      <h3 class="card-title">Why we exist</h3>
+      <p class="card-body">To create experiences in wild Argentina that make people feel alive again. We believe the best version of you lives somewhere between a river sunset and a bonfire, between kayaking at dawn and dancing at dusk. We exist to build those moments — and the community that remembers them forever.</p>
+    </div>
+    <div class="card">
+      <p class="card-icon">Vision</p>
+      <h3 class="card-title">Where we're going</h3>
+      <p class="card-body">To become the defining lifestyle travel brand of Argentine nature — the name that comes to mind when urban Argentines think about escaping beautifully. To build a community of people who've been changed by the same river, the same fire, the same music.</p>
+    </div>
+  </div>
+
+  <div class="mt-24"></div>
+
+  <p class="section-label">Brand Personality</p>
+  <p class="section-intro" style="margin-bottom: 24px;">If Corrientes Trip were a person, they'd be the friend who convinces you to leave your phone in the car — and you're grateful every time.</p>
+
+  <div class="values-grid" style="grid-template-columns: repeat(2,1fr); margin-bottom: 0;">
+    <div class="value-card">
+      <p class="value-name">The Wanderer</p>
+      <p class="value-desc">Knows every hidden beach, every dirt road, every local cook. Moves through the world with ease and curiosity. Makes you feel like you're discovering something that was always there, waiting for you.</p>
+    </div>
+    <div class="value-card">
+      <p class="value-name">The Host</p>
+      <p class="value-desc">Warm without being performative. Attentive without being intrusive. The kind of hospitality that feels like a friend who happens to know the best asado on the Paraná.</p>
+    </div>
+    <div class="value-card">
+      <p class="value-name">The Creative</p>
+      <p class="value-desc">Has taste. Notices the light at 6pm. Curates the playlist. Builds experiences with the same care a filmmaker builds a scene — because every moment is a scene worth remembering.</p>
+    </div>
+    <div class="value-card">
+      <p class="value-name">The Soul</p>
+      <p class="value-desc">Deeply Argentine. Doesn't need to prove anything. Carries the spirit of the litoral — its food, its music, its slowness — and shares it without a tourist board in sight.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 03: VALUES -->
+<div class="dark-section" style="margin: 0;">
+  <div style="max-width: 1100px; margin: 0 auto; padding: 0;">
+    <p class="section-number" style="color: rgba(200,146,42,0.12);">03</p>
+    <p class="section-label">Brand Values</p>
+    <h2 class="section-title">What we <em>believe</em></h2>
+
+    <div class="values-grid" style="grid-template-columns: repeat(3,1fr);">
+      <div class="value-card" style="background: rgba(245,240,232,0.03);">
+        <p class="value-num">01</p>
+        <p class="value-name" style="color: var(--cream);">Authenticity over aesthetics</p>
+        <p class="value-desc">We don't manufacture moments. We create the conditions for real ones. The chipa tastes this good because it's this recipe. The sunset is this beautiful because this is the Paraná.</p>
+      </div>
+      <div class="value-card" style="background: rgba(245,240,232,0.03);">
+        <p class="value-num">02</p>
+        <p class="value-name" style="color: var(--cream);">Intimacy over scale</p>
+        <p class="value-desc">Eight people, three days. Small by design. The kind of trip that only works because everyone in it matters. We'll never sacrifice depth for volume.</p>
+      </div>
+      <div class="value-card" style="background: rgba(245,240,232,0.03);">
+        <p class="value-num">03</p>
+        <p class="value-name" style="color: var(--cream);">Slowness as luxury</p>
+        <p class="value-desc">The most premium thing we offer isn't an amenity. It's time. Time to stop, look at the water, breathe. In a world of urgency, choosing to be slow is the ultimate flex.</p>
+      </div>
+      <div class="value-card" style="background: rgba(245,240,232,0.03);">
+        <p class="value-num">04</p>
+        <p class="value-name" style="color: var(--cream);">Nature as protagonist</p>
+        <p class="value-desc">Corrientes doesn't serve as a backdrop. The river, the Iberá, the birds at dawn — they are the experience. We are just the curators.</p>
+      </div>
+      <div class="value-card" style="background: rgba(245,240,232,0.03);">
+        <p class="value-num">05</p>
+        <p class="value-name" style="color: var(--cream);">Community as currency</p>
+        <p class="value-desc">The people who come once come back. The people who come back bring others. We're not building a database — we're building a tribe.</p>
+      </div>
+      <div class="value-card" style="background: rgba(245,240,232,0.03);">
+        <p class="value-num">06</p>
+        <p class="value-name" style="color: var(--cream);">Culture, not content</p>
+        <p class="value-desc">We film it because it's worth remembering — not to fill a feed. The aftermovie matters because the trip matters first.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 04: AUDIENCE -->
+<section id="audience">
+  <p class="section-number">04</p>
+  <p class="section-label">Target Audience Profiles</p>
+  <h2 class="section-title">The people we <em>exist for</em></h2>
+  <p class="section-intro">Three archetypes. One common thread: they're exhausted by the ordinary and hungry for something they can't quite name until they're in it.</p>
+
+  <div class="persona-grid">
+    <div class="persona-card">
+      <p class="persona-role">Persona 01</p>
+      <p class="persona-name">Valentina</p>
+      <p class="persona-age">29 years old · UX Designer · Remote worker</p>
+      <p class="persona-trait">Works from anywhere, but rarely goes anywhere interesting</p>
+      <p class="persona-trait">Follows surf camps in Bali but never books — this feels doable</p>
+      <p class="persona-trait">Spends on experiences, not things. Saves for Mercado Pago "travel fund"</p>
+      <p class="persona-trait">Instagram is curated nature, sunset photos, and local food</p>
+      <p class="persona-quote">"I don't need a spa. I need three days where my brain stops."</p>
+    </div>
+    <div class="persona-card">
+      <p class="persona-role">Persona 02</p>
+      <p class="persona-name">Tomás</p>
+      <p class="persona-age">34 years old · Co-founder of a startup · Buenos Aires</p>
+      <p class="persona-trait">Hasn't had a real vacation in 18 months. Knows it. Ignores it.</p>
+      <p class="persona-trait">When he disconnects, he really wants to disconnect — no coworking vibes</p>
+      <p class="persona-trait">Moves in friend groups of 6–10 people. Natural connector</p>
+      <p class="persona-trait">Loves asado, music, and experiences he can tell stories about</p>
+      <p class="persona-quote">"If it becomes a memory, it was worth it."</p>
+    </div>
+    <div class="persona-card">
+      <p class="persona-role">Persona 03</p>
+      <p class="persona-name">Lucía</p>
+      <p class="persona-age">26 years old · Art director · Buenos Aires / occasionally Rosario</p>
+      <p class="persona-trait">Heavily influenced by visual culture — needs it to look and feel right</p>
+      <p class="persona-trait">Into wellness but not in a performative way — yoga yes, green juice no</p>
+      <p class="persona-trait">Would come solo but feels safer in a curated small group</p>
+      <p class="persona-trait">Will be the one making the best content without even trying</p>
+      <p class="persona-quote">"I want to go somewhere that doesn't feel like a tourism ad."</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 05: BRAND STORY -->
+<div class="dark-section" id="story" style="margin: 0;">
+  <div style="max-width: 1100px; margin: 0 auto; padding: 0;">
+    <p class="section-number" style="color: rgba(200,146,42,0.12);">05</p>
+    <p class="section-label">Brand Story</p>
+    <h2 class="section-title">The origin <em>narrative</em></h2>
+
+    <div class="story-layout">
+      <div class="story-sidebar">
+        <p class="story-chapter">Chapter I</p>
+        <p class="story-heading">A river that doesn't rush</p>
+      </div>
+      <div class="story-body">
+        <p>There's a stretch of the Paraná river near Ituzaingó where the water moves so slowly you have to watch for a long time before you're sure it's moving at all. The locals know this. They've always known this. Generations have built their lives around the rhythm of this river — its floods, its fish, its light at the end of the day.</p>
+        <div class="story-pullquote">Somewhere between the city's noise and this river's silence, we realized: this is what people are looking for. They just don't know this exists.</div>
+        <p>Corrientes Trip was born from a simple observation: that Buenos Aires runs at a speed that exhausts people. That the people it exhausts are exactly the ones who would love this river, this food, this fire — if only someone curated the bridge between their world and this one.</p>
+        <p>We are that bridge. Not a hotel. Not a tour operator. A group of people who fell in love with Rincón Santa María and decided the best thing we could do was bring the right eight people here at a time, and let the Paraná do the rest.</p>
+        <p>The asado is the grandfather's recipe. The DJ plays as the sun hits the water at exactly the right angle. The kayaks are already in the water by the time you wake up. The Iberá is an hour away, and it will change you.</p>
+        <p>We're not selling a destination. We're offering a reset. Come with strangers, leave with friends. Leave the city behind. Find something you didn't know you'd lost.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 06: TONE OF VOICE -->
+<section>
+  <p class="section-number">06</p>
+  <p class="section-label">Tone of Voice</p>
+  <h2 class="section-title">How we <em>speak</em></h2>
+  <p class="section-intro">The voice of Corrientes Trip is the voice of someone who's been there, loved it, and can't stop thinking about it. Not a salesperson. Not an influencer. A friend.</p>
+
+  <div class="tone-grid">
+    <div class="tone-card">
+      <p class="tone-type is">We are</p>
+      <div class="tone-item">Poetic but never pretentious — beauty expressed simply</div>
+      <div class="tone-item">Warm but not effusive — one degree cooler than over-excited</div>
+      <div class="tone-item">Specific — the grandfather's asado, not "local food experiences"</div>
+      <div class="tone-item">Emotionally intelligent — we name the feeling, not just the activity</div>
+      <div class="tone-item">Confident without selling — we know the river speaks for itself</div>
+      <div class="tone-item">Argentine in soul — river, fire, mate, honesty</div>
+      <div class="tone-example">"¿Cuándo fue la última vez que viste el sol meterse en el río? Eso es lo que ofrecemos. Todo lo demás es extra."</div>
+    </div>
+    <div class="tone-card">
+      <p class="tone-type not">We are not</p>
+      <div class="tone-item">Corporate tourism speak ("unforgettable experiences", "world-class amenities")</div>
+      <div class="tone-item">Influencer hype — no "obsessed", no "literally can't even"</div>
+      <div class="tone-item">Generic wellness language — no "healing journey", no "transformative"</div>
+      <div class="tone-item">Pressure-based — no countdown timers, no "last 2 spots!!!" energy</div>
+      <div class="tone-item">Performatively eco — we love nature; we don't lecture about it</div>
+      <div class="tone-item">Translatable — the brand lives in Spanish, in Argentine Spanish</div>
+      <div class="tone-example">"No decimos que va a ser transformador. Solo que tres días acá cambian cómo recordás el año."</div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 07: TAGLINES -->
+<section style="padding-top: 0;">
+  <p class="section-number">07</p>
+  <p class="section-label">Taglines & Slogans</p>
+  <h2 class="section-title">Lines that <em>linger</em></h2>
+
+  <div class="tagline-list">
+    <div class="tagline-row">
+      <span class="tagline-use">Primary</span>
+      <span class="tagline-text">El río te espera.</span>
+      <span class="tagline-note">Simple, Argentine, timeless. Works as a CTA.</span>
+    </div>
+    <div class="tagline-row">
+      <span class="tagline-use">Hero</span>
+      <span class="tagline-text">No es un viaje. Es una pausa.</span>
+      <span class="tagline-note">Repositions the category entirely.</span>
+    </div>
+    <div class="tagline-row">
+      <span class="tagline-use">Emotional</span>
+      <span class="tagline-text">Volvés distinto.</span>
+      <span class="tagline-note">The promise. 2 words. Unforgettable.</span>
+    </div>
+    <div class="tagline-row">
+      <span class="tagline-use">Community</span>
+      <span class="tagline-text">Llegás de extraños. Te vas con el grupo del año.</span>
+      <span class="tagline-note">Social proof baked into the tagline.</span>
+    </div>
+    <div class="tagline-row">
+      <span class="tagline-use">Nature</span>
+      <span class="tagline-text">Donde el río tiene más tiempo que vos.</span>
+      <span class="tagline-note">Poetic contrast. Resonates with overworked urban audience.</span>
+    </div>
+    <div class="tagline-row">
+      <span class="tagline-use">Seasonal</span>
+      <span class="tagline-text">Julio, agosto, octubre. O el año que viene.</span>
+      <span class="tagline-note">Creates urgency without pressure. Elegant scarcity.</span>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 08: VISUAL IDENTITY -->
+<div class="dark-section" id="visual" style="margin: 0;">
+  <div style="max-width: 1100px; margin: 0 auto; padding: 0;">
+    <p class="section-number" style="color: rgba(200,146,42,0.12);">08</p>
+    <p class="section-label">Visual Identity</p>
+    <h2 class="section-title">How we <em>look</em></h2>
+
+    <p class="section-intro">The visual language of Corrientes Trip lives in the space between a 1970s Argentine travel poster and a contemporary surf brand lookbook. Film grain, golden hour, slow cinema.</p>
+
+    <p style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px;">Color Palette</p>
+    <div class="palette-row">
+      <div class="swatch-wrap">
+        <div class="swatch" style="background: #0e0c08;"></div>
+        <p class="swatch-name">Noche</p>
+        <p class="swatch-hex">#0E0C08</p>
+      </div>
+      <div class="swatch-wrap">
+        <div class="swatch" style="background: #c8922a;"></div>
+        <p class="swatch-name">Oro</p>
+        <p class="swatch-hex">#C8922A</p>
+      </div>
+      <div class="swatch-wrap">
+        <div class="swatch" style="background: #9e4a1e;"></div>
+        <p class="swatch-name">Brasas</p>
+        <p class="swatch-hex">#9E4A1E</p>
+      </div>
+      <div class="swatch-wrap">
+        <div class="swatch" style="background: #2a5e6e;"></div>
+        <p class="swatch-name">Paraná</p>
+        <p class="swatch-hex">#2A5E6E</p>
+      </div>
+      <div class="swatch-wrap">
+        <div class="swatch" style="background: #f5f0e8; border: 0.5px solid rgba(200,146,42,0.3);"></div>
+        <p class="swatch-name">Arena</p>
+        <p class="swatch-hex">#F5F0E8</p>
+      </div>
+    </div>
+
+    <p style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; margin-top: 40px;">Typography System</p>
+
+    <div class="type-specimen">
+      <p class="type-label">Display / Headlines — Cormorant Garamond</p>
+      <p class="type-display">El río te espera.</p>
+      <p class="type-body-sample">DM Sans Light — Body copy, captions, and UI text. Clean, contemporary, and warm. Never clinical, never cold. The body typeface recedes so the headline can breathe.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 16px;">
+      <div style="background: rgba(245,240,232,0.05); border: 0.5px solid rgba(200,146,42,0.2); border-radius: 8px; padding: 20px;">
+        <p style="font-size: 10px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Photography Style</p>
+        <p style="font-size: 13px; color: rgba(245,240,232,0.6); line-height: 1.7;">Film grain. Golden hour only. Candid over posed. People seen from behind. Rivers, fire, hands, food. No stock photography. Ever.</p>
+      </div>
+      <div style="background: rgba(245,240,232,0.05); border: 0.5px solid rgba(200,146,42,0.2); border-radius: 8px; padding: 20px;">
+        <p style="font-size: 10px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Video Language</p>
+        <p style="font-size: 13px; color: rgba(245,240,232,0.6); line-height: 1.7;">Super 8 / VHS aesthetic. Slow zooms. Nature sounds before music drops. Cinematic ratio (2.39:1). Aftermovies as short films, not highlight reels.</p>
+      </div>
+      <div style="background: rgba(245,240,232,0.05); border: 0.5px solid rgba(200,146,42,0.2); border-radius: 8px; padding: 20px;">
+        <p style="font-size: 10px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Logo Direction</p>
+        <p style="font-size: 13px; color: rgba(245,240,232,0.6); line-height: 1.7;">Serif wordmark. No icon. The name is the logo. Possible pairing: a single horizontal line, like the horizon. Stamp variant for merch.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 09: PILLARS -->
+<section>
+  <p class="section-number">09</p>
+  <p class="section-label">Brand Pillars</p>
+  <h2 class="section-title">The six <em>pillars</em></h2>
+  <p class="section-intro">Six experience categories that together define the Corrientes Trip universe. Every piece of content, every activity, every moment maps to one of these.</p>
+
+  <div class="pillars-layout">
+    <div class="pillar-col">
+      <p class="pillar-num">01</p>
+      <p class="pillar-name">Naturaleza</p>
+      <p class="pillar-desc">The Iberá, the Paraná, the birds, the sky. Nature is not the setting — it's the point.</p>
+    </div>
+    <div class="pillar-col">
+      <p class="pillar-num">02</p>
+      <p class="pillar-name">Aventura</p>
+      <p class="pillar-desc">Kayak, kitesurf, fishing, sailing, horseback riding. Physical presence in wild terrain.</p>
+    </div>
+    <div class="pillar-col">
+      <p class="pillar-num">03</p>
+      <p class="pillar-name">Música</p>
+      <p class="pillar-desc">The DJ set at sunset is not entertainment. It's the ritual that marks the transition from day to night.</p>
+    </div>
+    <div class="pillar-col">
+      <p class="pillar-num">04</p>
+      <p class="pillar-name">Gastronomía</p>
+      <p class="pillar-desc">El asado del abuelo. Mbejú. Carbonada. Food as cultural transmission, not just fuel.</p>
+    </div>
+    <div class="pillar-col">
+      <p class="pillar-num">05</p>
+      <p class="pillar-name">Wellness</p>
+      <p class="pillar-desc">Yoga at dawn, tarot at dusk, bonfire always. Wellness as presence, not performance.</p>
+    </div>
+    <div class="pillar-col" style="border-right: none;">
+      <p class="pillar-num">06</p>
+      <p class="pillar-name">Comunidad</p>
+      <p class="pillar-desc">Small groups. Real connections. The people you meet here are the point, not the backdrop.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 10: CUSTOMER JOURNEY -->
+<section id="strategy" style="padding-top: 0;">
+  <p class="section-number">10</p>
+  <p class="section-label">Customer Journey</p>
+  <h2 class="section-title">From scroll to <em>memory</em></h2>
+
+  <div class="journey-steps">
+    <div class="journey-step">
+      <div class="step-dot">1</div>
+      <p class="step-label">Discovery</p>
+      <p class="step-title">They see the reel</p>
+      <p class="step-desc">A sunset video. 8 seconds. Something feels different. They save it. They watch it again.</p>
+    </div>
+    <div class="journey-step">
+      <div class="step-dot">2</div>
+      <p class="step-label">Desire</p>
+      <p class="step-title">They follow the profile</p>
+      <p class="step-desc">The feed delivers more. The story behind it. The food. The people. The vibe hardens into want.</p>
+    </div>
+    <div class="journey-step">
+      <div class="step-dot">3</div>
+      <p class="step-label">Intent</p>
+      <p class="step-title">They message or visit</p>
+      <p class="step-desc">They DM, visit the link, or are referred by someone who went. The question is always the same: "when's the next one?"</p>
+    </div>
+    <div class="journey-step">
+      <div class="step-dot">4</div>
+      <p class="step-label">Booking</p>
+      <p class="step-title">They commit</p>
+      <p class="step-desc">Small deposit. WhatsApp group. The trip starts before the trip starts — the anticipation is part of the experience.</p>
+    </div>
+    <div class="journey-step">
+      <div class="step-dot">5</div>
+      <p class="step-label">Experience</p>
+      <p class="step-title">They live it</p>
+      <p class="step-desc">Three days. Eight people. The river, the fire, the asado, the music. Content happens naturally. No one has to try.</p>
+    </div>
+    <div class="journey-step">
+      <div class="step-dot">6</div>
+      <p class="step-label">Loyalty</p>
+      <p class="step-title">They become the brand</p>
+      <p class="step-desc">They post. They tell. They bring someone next time. The best marketing is someone who looks different after they come back.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 11: INSTAGRAM -->
+<div class="dark-section" style="margin: 0;">
+  <div style="max-width: 1100px; margin: 0 auto; padding: 0;">
+    <p class="section-number" style="color: rgba(200,146,42,0.12);">11</p>
+    <p class="section-label">Instagram Content Strategy</p>
+    <h2 class="section-title">Building desire, <em>frame by frame</em></h2>
+
+    <p class="section-intro">Instagram is the brand's living room. It must feel like a place worth spending time, not a brochure. Every post either creates desire, builds trust, or deepens community.</p>
+
+    <div class="ig-grid">
+      <div class="ig-card">
+        <div class="ig-card-header">
+          <p class="ig-card-type">Pillar 1 — 35%</p>
+          <p class="ig-card-title">Emotional Reels</p>
+        </div>
+        <div class="ig-card-body">
+          <p class="ig-item">Sunset + music — the hero content</p>
+          <p class="ig-item">Bonfire moments, slow mornings</p>
+          <p class="ig-item">Water, movement, silence</p>
+          <p class="ig-item">Hook: a question or a truth</p>
+          <p class="ig-item">No voiceover. Let the river speak.</p>
+        </div>
+      </div>
+      <div class="ig-card">
+        <div class="ig-card-header">
+          <p class="ig-card-type">Pillar 2 — 25%</p>
+          <p class="ig-card-title">Nature & Place</p>
+        </div>
+        <div class="ig-card-body">
+          <p class="ig-item">Iberá wildlife shots</p>
+          <p class="ig-item">River textures, light on water</p>
+          <p class="ig-item">Destination as character</p>
+          <p class="ig-item">Carousels: "5 things about Corrientes"</p>
+          <p class="ig-item">Educational without being a travel blog</p>
+        </div>
+      </div>
+      <div class="ig-card">
+        <div class="ig-card-header">
+          <p class="ig-card-type">Pillar 3 — 20%</p>
+          <p class="ig-card-title">Lifestyle & Food</p>
+        </div>
+        <div class="ig-card-body">
+          <p class="ig-item">The asado. Always the asado.</p>
+          <p class="ig-item">Mate, chipa, mbejú close-ups</p>
+          <p class="ig-item">Food as memory, not menu</p>
+          <p class="ig-item">Morning rituals: coffee, river, silence</p>
+          <p class="ig-item">The domestic moments that feel cinematic</p>
+        </div>
+      </div>
+      <div class="ig-card">
+        <div class="ig-card-header">
+          <p class="ig-card-type">Pillar 4 — 15%</p>
+          <p class="ig-card-title">Community & People</p>
+        </div>
+        <div class="ig-card-body">
+          <p class="ig-item">Candid groups — laughing, eating</p>
+          <p class="ig-item">People from behind, facing the river</p>
+          <p class="ig-item">Testimonials as stories, not quotes</p>
+          <p class="ig-item">"Who was on the last trip" series</p>
+          <p class="ig-item">No forced smiles. Real moments only.</p>
+        </div>
+      </div>
+      <div class="ig-card">
+        <div class="ig-card-header">
+          <p class="ig-card-type">Pillar 5 — 5%</p>
+          <p class="ig-card-title">Conversion Content</p>
+        </div>
+        <div class="ig-card-body">
+          <p class="ig-item">"Quedan X lugares para julio"</p>
+          <p class="ig-item">What's included — visual format</p>
+          <p class="ig-item">Price never in the feed</p>
+          <p class="ig-item">CTA always leads to DM or link</p>
+          <p class="ig-item">Scarcity is real — use it honestly</p>
+        </div>
+      </div>
+      <div class="ig-card">
+        <div class="ig-card-header">
+          <p class="ig-card-type">Cadence</p>
+          <p class="ig-card-title">Weekly rhythm</p>
+        </div>
+        <div class="ig-card-body">
+          <p class="ig-item">Mon — Emotional reel</p>
+          <p class="ig-item">Wed — Carousel: destination / food</p>
+          <p class="ig-item">Fri — Reel with FOMO / urgency</p>
+          <p class="ig-item">Sun — Slow post: quote or visual</p>
+          <p class="ig-item">Daily stories: BTS, polls, questions</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="background: rgba(200,146,42,0.08); border: 0.5px solid rgba(200,146,42,0.2); border-radius: 12px; padding: 32px; margin-top: 8px;">
+      <p style="font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px;">The golden rule of Corrientes Trip content</p>
+      <p style="font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 300; font-style: italic; color: var(--cream); line-height: 1.5;">Never sell an activity. Always sell the feeling that precedes, accompanies, or follows it. The kayak is not the point. The silence on the water at 7am is the point.</p>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 12: WEBSITE -->
+<section>
+  <p class="section-number">12</p>
+  <p class="section-label">Website Strategy</p>
+  <h2 class="section-title">A site that feels like <em>arriving</em></h2>
+  <p class="section-intro">The website is the first immersive experience with the brand. It must feel like crossing a threshold — from the city you came from, to the river you're headed to.</p>
+
+  <div class="sitemap">
+    <div class="sitemap-row">
+      <div class="sitemap-node primary" style="text-align: center;">
+        <p class="node-label">Entry Point</p>
+        <p class="node-title" style="color: var(--cream); font-family: 'Cormorant Garamond', serif; font-size: 22px;">corrientestrip.com</p>
+        <p class="node-desc">Full-bleed video hero. One line. One CTA. No nav visible on load.</p>
+      </div>
+    </div>
+    <div class="sitemap-row">
+      <div class="sitemap-node">
+        <p class="node-label">Page 01</p>
+        <p class="node-title">La experiencia</p>
+        <p class="node-desc">What it feels like, not what it includes. Cinematic scroll with emotion-first copy.</p>
+      </div>
+      <div class="sitemap-node">
+        <p class="node-label">Page 02</p>
+        <p class="node-title">El lugar</p>
+        <p class="node-desc">Rincón Santa María, the Paraná, the Iberá. The destination as protagonist.</p>
+      </div>
+      <div class="sitemap-node">
+        <p class="node-label">Page 03</p>
+        <p class="node-title">Las actividades</p>
+        <p class="node-desc">Minimal list format. Each activity with a one-line emotional description, not a bullet.</p>
+      </div>
+    </div>
+    <div class="sitemap-row">
+      <div class="sitemap-node">
+        <p class="node-label">Page 04</p>
+        <p class="node-title">Fechas & precios</p>
+        <p class="node-desc">Three dates. Clear pricing. No tricks. Reservation via WhatsApp or form.</p>
+      </div>
+      <div class="sitemap-node">
+        <p class="node-label">Page 05</p>
+        <p class="node-title">El aftermovie</p>
+        <p class="node-desc">The single most important conversion tool. A full-screen cinematic film of the experience.</p>
+      </div>
+      <div class="sitemap-node">
+        <p class="node-label">Page 06</p>
+        <p class="node-title">La comunidad</p>
+        <p class="node-desc">Who comes. Who came. Short stories. Feed integration. Social proof without testimonials.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top: 32px; border: 0.5px solid var(--border); border-radius: 12px; padding: 32px;">
+    <p style="font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px;">Design direction</p>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+      <div>
+        <p style="font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 8px;">The hero</p>
+        <p style="font-size: 13px; color: var(--muted); line-height: 1.7;">Full-bleed video. The tagline "El río te espera." A single button: "Ver fechas." That's it. No logo in the top left. The experience is the brand.</p>
+      </div>
+      <div>
+        <p style="font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 8px;">The scroll</p>
+        <p style="font-size: 13px; color: var(--muted); line-height: 1.7;">Slow-loaded sections. Full-width imagery. Text that appears as you descend. The scroll should feel like approaching the river — slow, inevitable, rewarding.</p>
+      </div>
+      <div>
+        <p style="font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 8px;">Mobile-first</p>
+        <p style="font-size: 13px; color: var(--muted); line-height: 1.7;">90% of visitors will arrive from Instagram on their phone. The entire experience must be flawless at 390px. Everything else is secondary.</p>
+      </div>
+      <div>
+        <p style="font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 8px;">The conversion</p>
+        <p style="font-size: 13px; color: var(--muted); line-height: 1.7;">Every page ends with the same CTA: "¿Cuándo venís?" Direct to WhatsApp or a minimal booking form. No third-party booking platforms in year one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 13: COMPETITIVE DIFFERENTIATION -->
+<div class="dark-section" style="margin: 0;">
+  <div style="max-width: 1100px; margin: 0 auto; padding: 0;">
+    <p class="section-number" style="color: rgba(200,146,42,0.12);">13</p>
+    <p class="section-label">Competitive Differentiation</p>
+    <h2 class="section-title">Why there's <em>nothing else</em> like this</h2>
+
+    <table class="diff-table">
+      <thead>
+        <tr>
+          <th>What they want</th>
+          <th>Traditional tourism</th>
+          <th>Hostel travel</th>
+          <th>Luxury hotel</th>
+          <th style="color: var(--gold-light);">Corrientes Trip</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Authentic Argentine nature</td>
+          <td><span class="cross">Partial</span></td>
+          <td><span class="cross">Rarely</span></td>
+          <td><span class="cross">Framed</span></td>
+          <td><span class="check">Core promise</span></td>
+        </tr>
+        <tr>
+          <td>Premium feel without stuffiness</td>
+          <td><span class="cross">Too rigid</span></td>
+          <td><span class="cross">Too casual</span></td>
+          <td><span class="cross">Too formal</span></td>
+          <td><span class="check">Boutique sweet spot</span></td>
+        </tr>
+        <tr>
+          <td>Music & culture embedded</td>
+          <td><span class="cross">No</span></td>
+          <td><span class="cross">Generic</span></td>
+          <td><span class="cross">No</span></td>
+          <td><span class="check">DJ sessions, bonfire, soul</span></td>
+        </tr>
+        <tr>
+          <td>Small group, real community</td>
+          <td><span class="cross">Large groups</span></td>
+          <td><span class="cross">Strangers only</span></td>
+          <td><span class="cross">Isolation</span></td>
+          <td><span class="check">8 people by design</span></td>
+        </tr>
+        <tr>
+          <td>Organic, filmable content</td>
+          <td><span class="cross">Generic visuals</span></td>
+          <td><span class="cross">Low quality</span></td>
+          <td><span class="cross">Staged</span></td>
+          <td><span class="check">Cinematic by nature</span></td>
+        </tr>
+        <tr class="highlight">
+          <td>An experience they'll talk about</td>
+          <td><span class="cross">Forgotten</span></td>
+          <td><span class="cross">Forgotten</span></td>
+          <td><span class="cross">Told as wealth signal</span></td>
+          <td><span class="check">Told as identity story</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- FINAL STATEMENT -->
+<div style="background: var(--night); padding: 100px 40px;">
+  <p class="big-quote">"The goal isn't to build the most popular travel brand in Argentina. It's to build <strong>the one people are most loyal to</strong> — the one that gave them three days they still talk about two years later."</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-logo">Corrientes <em>Trip</em></p>
+  <p class="footer-tagline">Brand Strategy Document · 2025</p>
+  <p style="font-family: 'Cormorant Garamond', serif; font-size: 20px; font-style: italic; color: rgba(245,240,232,0.3); margin-bottom: 32px;">El río te espera.</p>
+  <p class="footer-note">Brand positioning · Mission · Personality · Values · Audience · Story · Voice · Visual identity · Pillars · Journey · Instagram · Website</p>
+</footer>
+
+</body>
+</html>
